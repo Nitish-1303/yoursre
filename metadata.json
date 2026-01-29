@@ -1,0 +1,8 @@
+{
+  "name": "YourSRE - Expert-Led SRE for Startups",
+  "description": "A high-performance informational site for YourSRE, featuring an animated tech stack, lead capture, and technical credibility markers for startup teams.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
